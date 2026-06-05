@@ -1,0 +1,110 @@
+{
+  "top_genres_by_rating": {
+    "Drama": 3.9257285916035434,
+    "Comedy": 3.923512597925048,
+    "Fantasy": 3.918249038745933,
+    "Romance": 3.9132774753837687,
+    "Animation": 3.9130057575518573
+  },
+  "platform_performance": {
+    "mobile": {
+      "n_interactions": 18600,
+      "avg_rating": 3.906,
+      "avg_watch": 0.667
+    },
+    "smart-tv": {
+      "n_interactions": 18560,
+      "avg_rating": 3.921,
+      "avg_watch": 0.666
+    },
+    "tablet": {
+      "n_interactions": 18677,
+      "avg_rating": 3.914,
+      "avg_watch": 0.665
+    },
+    "web": {
+      "n_interactions": 18569,
+      "avg_rating": 3.911,
+      "avg_watch": 0.667
+    }
+  },
+  "churn_analysis": {
+    "high": {
+      "n_users": 369,
+      "avg_sessions": 12.22,
+      "avg_session_min": 61.66
+    },
+    "low": {
+      "n_users": 1028,
+      "avg_sessions": 11.71,
+      "avg_session_min": 59.89
+    },
+    "medium": {
+      "n_users": 603,
+      "avg_sessions": 11.55,
+      "avg_session_min": 60.87
+    }
+  },
+  "peak_engagement_hours": {
+    "0": 0.7429,
+    "1": 0.7316,
+    "2": 0.7363,
+    "3": 0.7359,
+    "4": 0.7368,
+    "5": 0.7383,
+    "6": 0.7368,
+    "7": 0.7345,
+    "8": 0.7316,
+    "9": 0.7378,
+    "10": 0.7352,
+    "11": 0.7353,
+    "12": 0.736,
+    "13": 0.7374,
+    "14": 0.7328,
+    "15": 0.7345,
+    "16": 0.7396,
+    "17": 0.7398,
+    "18": 0.7373,
+    "19": 0.7371,
+    "20": 0.7284,
+    "21": 0.7354,
+    "22": 0.7377,
+    "23": 0.7345
+  },
+  "content_type_performance": {
+    "documentary": {
+      "avg_rating": 3.924,
+      "avg_watch": 0.668,
+      "n_interactions": 10332
+    },
+    "movie": {
+      "avg_rating": 3.911,
+      "avg_watch": 0.666,
+      "n_interactions": 35750
+    },
+    "series": {
+      "avg_rating": 3.917,
+      "avg_watch": 0.665,
+      "n_interactions": 25816
+    },
+    "short": {
+      "avg_rating": 3.856,
+      "avg_watch": 0.667,
+      "n_interactions": 2508
+    }
+  },
+  "sessions_by_tier": {
+    "basic": 11.94,
+    "enterprise": 11.35,
+    "free": 11.84,
+    "premium": 11.53
+  },
+  "dataset_stats": {
+    "total_users": 2000,
+    "total_items": 500,
+    "total_ratings": 74406,
+    "data_sparsity": 0.925594,
+    "avg_rating": 3.913,
+    "avg_watch_pct": 0.666
+  }
+}
